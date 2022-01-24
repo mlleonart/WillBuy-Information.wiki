@@ -1,3 +1,3 @@
-[¿Qué es?](Quees)
-[¿Para qué sirve?](ParaQueSirve)
-[¿Por qué WillBuy?](PorQueWillBuy)
+[¿Qué es?](Que Es)
+[¿Para qué sirve?](Para Que Sirve)
+[¿Por qué WillBuy?](Por Que WillBuy)
