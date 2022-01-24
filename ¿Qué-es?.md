@@ -1,1 +1,0 @@
-WillBuy, es una aplicación exclusiva para sistemas operativos Windows 10®. Que permite a personas, familias y emprendedores entender su realidad financiera, ordenar, gestionar y administrar de forma eficiente su flujo de capital. Bajar gastos innecesarios y sacarles fruto a sus ingresos logrando una estabilidad económica.
