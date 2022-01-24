@@ -1,6 +1,5 @@
-[¿Qué es?](QueEs)
-[¿Para qué sirve?](ParaQueSirve)
-[¿Por qué WillBuy?](PorQueWillBuy)
-[¿Cómo se trabaja?](ComoSeTrabaja)
 
 [[¿Qué es?]]
+[[¿Para qué sirve?]]
+[[¿Por qué WillBuy?]]
+[[¿Cómo se trabaja?]]
